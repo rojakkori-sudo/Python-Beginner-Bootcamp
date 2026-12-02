@@ -2,49 +2,59 @@
 
 Welcome to my Python Beginner Bootcamp repository!
 
-This repository contains my Python practice programs and DSA problem-solving exercises. I am building my Python programming skills by practising different concepts and solving problems.
+This repository contains Python programs that I have practised while learning Python and Data Structures & Algorithms (DSA).
 
 ## Topics Covered
 
-- Power of Two
-- Anagram Strings
-- Isomorphic Strings
-- Duplicate Elements in an Array
-- Count Set Bits
-- Digital Root
-- Happy Number
-- Find Unique Element in an Array
+- Number Problems
+- String Problems
+- Array Problems
+- Basic Python Logic
+- Loops and Conditions
+- Functions
 
-## 📂 Python Programs
+## Python Programs
 
-| File Name | Problem |
-|---|---|
-| `check_num_is_power_of_two.py` | Check whether a number is a power of two |
-| `check_two_strings_anagrams.py` | Check whether two strings are anagrams |
-| `check_two_strings_Isomorphic.py` | Check whether two strings are isomorphic |
-| `checking_for_duplicate_num_in_array.py` | Find duplicate elements in an array |
-| `count_set_bit_in_num.py` | Count the set bits in a number |
-| `find_digital_root_number.py` | Find the digital root of a number |
-| `find_is_num_happy.py` | Check whether a number is happy |
-| `find_unique_ele_in_arr.py` | Find the unique element in an array |
+| No. | Program Name | Description |
+|---|---|---|
+| 1 | Check Power of Two | Check whether a number is a power of two |
+| 2 | Anagram Strings | Check whether two strings are anagrams |
+| 3 | Isomorphic Strings | Check whether two strings are isomorphic |
+| 4 | Duplicate Elements in Array | Find duplicate elements in an array |
+| 5 | Convert Number to Excel Column | Convert a number into an Excel column title |
+| 6 | Count Set Bits | Count the number of set bits in a number |
+| 7 | Digital Root | Find the digital root of a number |
+| 8 | Happy Number | Check whether a number is a happy number |
+| 9 | Majority Element in Array | Find the majority element in an array |
+| 10 | Unique Element in Array | Find the element that appears only once |
 
-##  Technologies Used
+## Technologies Used
 
-- Python 3
+- Python 3.13
 - Visual Studio Code
-- Git and GitHub
+- Git
+- GitHub
 
 ## How to Run
 
 1. Clone this repository.
 2. Open the project folder in VS Code.
-3. Open the Python file you want to execute.
-4. Run the program using Python.
+3. Select any Python file.
+4. Run the program using:
 
-## Learning Goal
+```bash
+python filename.py
+```
 
-My goal is to improve my Python programming skills, strengthen my problem-solving ability, and prepare for technical interviews.
+## Learning Goals
 
-##  Author
+- Improve Python programming skills.
+- Practise problem-solving.
+- Understand DSA concepts.
+- Prepare for technical interviews.
 
-Python Learner | Aspiring Software Developer
+## Author
+
+Roja K.
+
+Learning Python | Practising DSA | Improving Problem-Solving Skills
