@@ -1,10 +1,10 @@
-# Python Beginner Bootcamp 🐍
+# Python Beginner Bootcamp!
 
 Welcome to my Python Beginner Bootcamp repository!
 
 This repository contains my Python practice programs and DSA problem-solving exercises. I am building my Python programming skills by practising different concepts and solving problems.
 
-## 📚 Topics Covered
+## Topics Covered
 
 - Power of Two
 - Anagram Strings
@@ -28,23 +28,23 @@ This repository contains my Python practice programs and DSA problem-solving exe
 | `find_is_num_happy.py` | Check whether a number is happy |
 | `find_unique_ele_in_arr.py` | Find the unique element in an array |
 
-## 🛠️ Technologies Used
+##  Technologies Used
 
 - Python 3
 - Visual Studio Code
 - Git and GitHub
 
-## ▶️ How to Run
+## How to Run
 
 1. Clone this repository.
 2. Open the project folder in VS Code.
 3. Open the Python file you want to execute.
 4. Run the program using Python.
 
-## 🎯 Learning Goal
+## Learning Goal
 
 My goal is to improve my Python programming skills, strengthen my problem-solving ability, and prepare for technical interviews.
 
-## 👩‍💻 Author
+##  Author
 
 Python Learner | Aspiring Software Developer
